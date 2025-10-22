@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal website of Dennise Marie P. Menor, BS Information Technology student at Batangas State University.">
+    <title>About Me - Personal Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="dynamic-header">
+        <h1>About Me</h1>
+        <p>Welcome to my personal page! This is a simple website about me.</p>
+    </header>
+
+    <main>
+        <section id="about" class="active">
+            <h2>About Me</h2>
+            <p>I am <strong>Dennise Marie P. Menor</strong>, a passionate student of Batangas State University. I am a 3rd year student, currently taking Bachelor of Science in Information Technology major in Business Analytics.</p>
+            <p>This system provides some information about me and what drives me to be in this field.</p>
+
+            <figure class="image-gallery">
+                <img src="code.jpg" alt="Coding project example" loading="lazy">
+                <img src="me.jpg" alt="Personal photo of Dennise" loading="lazy">
+                <img src="bsu.jpg" alt="Batangas State University campus" loading="lazy">
+                <figcaption>Gallery of personal and academic moments: coding projects, a photo of me, and the BSU campus.</figcaption>
+            </figure>
+            <p>These pictures showcase moments from my life and work. These pictures tell how my days are spent and what are those things that are connected in my daily life.</p>
+        </section>
+
+        <section id="personal-interest">
+            <h2>Personal Interests</h2>
+            <p>Here are some of my personal interests: I love to watch the K-pop girl group, Twice. They inspire me because of their dedication to what they do. Also, I love to travel and take sunset pictures; sunsets calm me every day and give me peace. Lastly, I love to go to the coffee shop and drink coffee. This helps me to unwind and to take a break from everything.</p>
+            <p>This interface shows detailed previews of my hobbies, including photos and description.</p>
+
+            <figure class="image-gallery">
+                <div class="interest-item">
+                    <img src="twice.jpg" alt="K-pop group Twice performing">
+                    <p class="label">💃 Watching Twice</p>
+                </div>
+                <div class="interest-item">
+                    <img src="sunset.jpg" alt="Sunset during travel">
+                    <p class="label">🌅 Travelling</p>
+                </div>
+                <div class="interest-item">
+                    <img src="coffee.jpg" alt="Cup of coffee at a shop">
+                    <p class="label">☕ Drinking Coffee</p>
+                </div>
+                <figcaption>Images representing my hobbies: K-pop performances, travel sunsets, and coffee moments.</figcaption>
+            </figure>
+
+            <p>These images represent my favorite pastimes — watching Twice, travelling, drinking coffee — all of which inspire creativity and balance in my daily life.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Computer literacy</li>
+                <li>Problem-solving skills</li>
+                <li>Critical thinking skills</li>
+                <li>Communication skills</li>
+                <li>Teamwork skills</li>
+                <li>Time management skills</li>
+                <li>Programming skills (Python, Java, C++)</li>
+            </ul>
+            <p>This section highlights my technical and personal skills with proficiency levels.</p>
+        </section>
+
+        <section id="whyit">
+            <h2>Why IT?</h2>
+            <p>I chose IT because it combines my love for problem-solving with real-world impact. Technology drives innovation, and in Business Analytics, I can turn data into insights that help businesses grow. This field excites me as it allows me to blend creativity, logic, and analytics to solve complex challenges in a digital world.</p>
+
+            <figure class="image-gallery">
+                <img src="1.png" alt="Coding project example" loading="lazy">
+                <img src="2.png" alt="Personal photo of Dennise" loading="lazy">
+                <img src="3.png" alt="Batangas State University campus" loading="lazy">
+                <figcaption>Gallery of IT-related moments: coding projects, and data interpretation using excel.</figcaption>
+            </figure>
+            <p>These pictures showcase moments from my life and work related to IT. They highlight how technology integrates into my daily routine and fuels my passion for this field.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Feel free to reach out! This interface includes ways to connect with me via email, phone, or social media.</p>
+            
+            <div class="image-gallery">
+                <div class="interest-item">
+                    <img src="instagram.jpg" alt="Instagram profile icon">
+                    <p class="label">📸 Instagram</p>
+                </div>
+                <div class="interest-item">
+                    <img src="facebook.jpg" alt="Facebook profile icon">
+                    <p class="label">📘 Facebook</p>
+                </div>
+                <div class="interest-item">
+                    <img src="github.jpg" alt="GitHub profile icon">
+                    <p class="label">💻 GitHub</p>
+                </div>
+            </div>
+            
+            <p>Email: <a href="mailto:menordennisemarie9@gmail.com">menordennisemarie9@gmail.com</a> | Phone: +63-994-8717-731</p>
+            <p>These pictures represent my preferred contact methods and platforms.</p>
+        </section>
+    </main>
+
+    <footer>
+        <nav>
+            <button id="btn-about" class="active" onclick="showSection('about')" aria-label="About Me">About</button>
+            <button id="btn-personal-interest" onclick="showSection('personal-interest')" aria-label="Personal Interests">Personal Interest</button>
+            <button id="btn-skills" onclick="showSection('skills')" aria-label="Skills">Skills</button>
+            <button id="btn-whyit" onclick="showSection('whyit')" aria-label="Why IT?">Why IT?</button>
+            <button id="btn-contact" onclick="showSection('contact')" aria-label="Contact">Contact</button>
+        </nav>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
